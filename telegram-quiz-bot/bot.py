@@ -24,6 +24,63 @@ WEEKLY_SCHEDULE = {
     6: {"label": "Current Affairs", "subjects": ["current_affairs"]},
 }
 
+# 50 Daily Quotes (30 Kung Fu Panda characters + 20 Warriors & Philosophers)
+DAILY_QUOTES = [
+    # --- 30 Kung Fu Panda Quotes ---
+    {"text": "Let go of what happened yesterday and stop fearing tomorrow; focus completely on the effort you can give today.", "author": "Master Oogway (Kung Fu Panda)"},
+    {"text": "There is no hidden shortcut to mastery; the real magic begins the moment you believe in your own effort.", "author": "Po (Kung Fu Panda)"},
+    {"text": "A calm mind sees the solution clearly, while a restless mind only creates more noise.", "author": "Master Oogway (Kung Fu Panda)"},
+    {"text": "If you only practice what already feels easy, you will never discover how capable you truly are.", "author": "Master Shifu (Kung Fu Panda)"},
+    {"text": "True strength is not about defeating others; it is about conquering your own doubts every single day.", "author": "Tigress (Kung Fu Panda)"},
+    {"text": "You cannot control the storm around you, but you can always control the stillness within you.", "author": "Master Oogway (Kung Fu Panda)"},
+    {"text": "Even the longest journey up the mountain starts with showing up for one quiet hour of practice.", "author": "Master Shifu (Kung Fu Panda)"},
+    {"text": "Your past mistakes do not decide your future rank; your daily habits from today do.", "author": "Po (Kung Fu Panda)"},
+    {"text": "Patience is not waiting passively; it is working steadily while trusting that the seed will grow.", "author": "Master Oogway (Kung Fu Panda)"},
+    {"text": "Before you can win the exam in the hall, you must win the battle of focus inside your own mind.", "author": "Master Shifu (Kung Fu Panda)"},
+    {"text": "Do not compare your beginning to someone else's finish line; walk your own path with discipline.", "author": "Po (Kung Fu Panda)"},
+    {"text": "Greatness is rarely born from talent alone; it is forged through patience, humility, and daily repetition.", "author": "Master Shifu (Kung Fu Panda)"},
+    {"text": "When you stop worrying about the result and immerse yourself in the process, clarity naturally follows.", "author": "Master Oogway (Kung Fu Panda)"},
+    {"text": "Every master was once a beginner who refused to quit when the training got tough.", "author": "Master Shifu (Kung Fu Panda)"},
+    {"text": "An anxious mind misses the simplest answers; breathe, stay grounded, and trust your preparation.", "author": "Master Oogway (Kung Fu Panda)"},
+    {"text": "You do not need to be someone else to succeed; you only need to become the most disciplined version of yourself.", "author": "Po (Kung Fu Panda)"},
+    {"text": "What feels like a setback today is often the exact lesson preparing you for a bigger victory tomorrow.", "author": "Master Oogway (Kung Fu Panda)"},
+    {"text": "Master the fundamentals so well that pressure cannot shake your foundation.", "author": "Master Shifu (Kung Fu Panda)"},
+    {"text": "Doubt fades the moment action begins; pick up the book and take the first step.", "author": "Tigress (Kung Fu Panda)"},
+    {"text": "True confidence is quiet; it comes from thousands of honest hours spent when nobody was watching.", "author": "Tigress (Kung Fu Panda)"},
+    {"text": "Do not rush the harvest—water your preparation daily and let time do its work.", "author": "Master Oogway (Kung Fu Panda)"},
+    {"text": "A scattered mind chases ten shortcuts; a focused mind finishes one syllabus completely.", "author": "Master Shifu (Kung Fu Panda)"},
+    {"text": "When you embrace hard work without complaining, you become unstoppable.", "author": "Po (Kung Fu Panda)"},
+    {"text": "Inner peace does not mean avoiding challenges; it means facing them with a steady heart.", "author": "Master Oogway (Kung Fu Panda)"},
+    {"text": "Small, consistent victories every morning build the confidence to face any exam paper.", "author": "Mr. Ping (Kung Fu Panda)"},
+    {"text": "Let your discipline be louder than your excuses.", "author": "Tigress (Kung Fu Panda)"},
+    {"text": "The mind is sharpest when it is neither chasing yesterday's regret nor tomorrow's fear.", "author": "Master Oogway (Kung Fu Panda)"},
+    {"text": "Stay humble in your wins and steady in your losses—both are just teachers on the path.", "author": "Master Shifu (Kung Fu Panda)"},
+    {"text": "Consistency turns ordinary effort into extraordinary mastery.", "author": "Po (Kung Fu Panda)"},
+    {"text": "Believe that your daily effort matters, because every single revision brings you closer to your goal.", "author": "Mr. Ping (Kung Fu Panda)"},
+
+    # --- 20 Classic Warrior & Philosopher Quotes ---
+    {"text": "Step by step, walk the thousand-mile road.", "author": "Miyamoto Musashi"},
+    {"text": "Do nothing that is of no use to your path.", "author": "Miyamoto Musashi"},
+    {"text": "Today's true victory is overcoming who you were yesterday.", "author": "Miyamoto Musashi"},
+    {"text": "There is more than one path to the top of the mountain; find yours and climb steadily.", "author": "Miyamoto Musashi"},
+    {"text": "Train your mind to see beyond what is obvious on the surface.", "author": "Miyamoto Musashi"},
+    {"text": "Victorious warriors win first in preparation, and then go to the battlefield.", "author": "Sun Tzu"},
+    {"text": "In the midst of chaos, there is also opportunity.", "author": "Sun Tzu"},
+    {"text": "Know yourself and know your test, and you need not fear the outcome of a hundred battles.", "author": "Sun Tzu"},
+    {"text": "A journey of a thousand miles begins with a single step.", "author": "Lao Tzu"},
+    {"text": "Mastering others is strength; mastering yourself is true power.", "author": "Lao Tzu"},
+    {"text": "Nature does not hurry, yet everything is accomplished.", "author": "Lao Tzu"},
+    {"text": "When I let go of what I am, I become what I might be.", "author": "Lao Tzu"},
+    {"text": "You have power over your own mind, not over outside events; realize this and you will find strength.", "author": "Marcus Aurelius"},
+    {"text": "Waste no more time arguing about what a good person should be—simply be one.", "author": "Marcus Aurelius"},
+    {"text": "The obstacle in the path becomes the way forward.", "author": "Marcus Aurelius"},
+    {"text": "First say to yourself what you would be, and then do what you have to do.", "author": "Epictetus"},
+    {"text": "No great thing is created suddenly; it takes time and steady effort.", "author": "Epictetus"},
+    {"text": "Luck is what happens when preparation meets opportunity.", "author": "Seneca"},
+    {"text": "It does not matter how slowly you go, as long as you do not stop.", "author": "Confucius"},
+    {"text": "Arise, awake, and stop not till the goal is reached.", "author": "Swami Vivekananda"},
+]
+
 
 def fetch_unposted_ids(supabase, subjects):
     """Pagination ke saath target subjects ke saare unposted direct question IDs fetch karein."""
@@ -144,11 +201,14 @@ async def send_daily_quiz():
 
         bot = Bot(token=TELEGRAM_BOT_TOKEN)
 
+        # 🟢 AUTO-ROTATING DAILY QUOTE (50 din tak bina repeat hue)
+        day_of_year = ist_now.timetuple().tm_yday
+        today_item = DAILY_QUOTES[day_of_year % len(DAILY_QUOTES)]
+
         note_message = (
-            "🚀 <b>Ready to crack your next Himachal Govt Exam?</b>\n\n"
-            "Don't just guess, test yourself! Attempt full-length mock tests, track your daily streak, "
-            "and compete on the live State Leaderboard.\n\n"
-            "🌐 <b><a href='https://hp-exam-pro.vercel.app'>👉 Join HP Exam Pro Now</a></b>"
+            f"<blockquote>💡 <i>\"{today_item['text']}\"</i>\n"
+            f"— <b>{today_item['author']}</b></blockquote>\n\n"
+            "🌐 <b><a href='https://hp-exam-pro.vercel.app'>👉 Practice Full Mock Tests on HP Exam Pro</a></b>"
         )
 
         posted_any = False
